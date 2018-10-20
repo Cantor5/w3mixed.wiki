@@ -6,4 +6,5 @@ Tools
 * [CSS Code Generators](https://html-css-js.com/css/generator/)
 * [CSS Color Codes](https://www.quackit.com/css/css_color_codes.cfm)
 * [w3schools.com](https://www.w3schools.com/)
-
+* [vim operator](https://whileimautomaton.net/2008/11/vimm3/operator)
+* [Vim cheatsheet](https://devhints.io/vim)
