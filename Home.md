@@ -11,3 +11,5 @@ Tools
 * [vim operator](https://whileimautomaton.net/2008/11/vimm3/operator)
 * [Vim cheatsheet](https://devhints.io/vim)
 * [VIM SCHNELLÜBERSICHT](http://tnerual.eriogerg.free.fr/vimqrc-ge.html)
+* [Gimp - Handbuch](http://gimp-handbuch.de/)
+* [gimphelp](http://www.gimphelp.org/)
